@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Wassim</title>
+    <link rel="icon" href="content/catJAM.gif">
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://kit.fontawesome.com/796e94a7eb.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="main-content">
+    <header class="container header active" id="home">
+        <div class="header-content">
+            <div class="left-header">
+                <div class="h-shape"></div>
+                <div class="image" >
+                    <img src="img/moi1.jpg" alt="">
+                </div>
+            </div>
+            <div class="right-header">
+                <h1 class="name">
+                    Bonjour, je suis <span>Wassim El hamouli.</span>
+                </h1>
+                <p>
+                    Ceci est un portfolio ayant pour but d'être présenté pour les examens de fin d'année de BTS.
+                </p>
+                <p>
+                    Etudiant en BTS SIO au lycée Valadon à LIMOGES.<br>
+                </p>
+                <div class="btn-con">
+                    <a href="content\CV_El_hamouli_Wassim.pdf" class="main-btn" download="CV_El_hamouli_Wassim.pdf">
+                        <span class="btn-text" >Télécharger mon CV</span>
+                        <span class="btn-icon"><i class="fas fa-download"></i></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="container about" id="infos">
+            <div class="main-title">
+                <h2>Infos sur <span>moi</span><span class="bg-text"></span></h2>
+            </div>
+            <div class="about-container">
+                <div class="left-about">
+                    <h4>Présentation</h4>
+                    <p>
+                        
+                        Bonjour, je m'appelle Wassim, j'ai 22 ans et je suis au lycée Valadon en BTS SIO. <br>
+                        Passionné par  la cybersecurité et les ordinateurs depuis petit. <br>
+
+                 
+                        
+                        <br /> <br /> 
+                    
+                    </p>
+                    <div class="btn-con">
+                        <a href="content\CV_El_hamouli_Wassim.pdf" class="main-btn" download="CV_El_hamouli_Wassim.pdf">
+                            <span class="btn-text" >Télécharger mon CV</span>
+                            <span class="btn-icon"><i class="fas fa-download"></i></span>
+                        </a>
+                    </div>
+                </div>
+                <div class="right-about">
+                    <!-- <div class="slider-container">
+                        <div class="menu">
+                          <label class="btnlbl" for="slide-dot-1">1</label>
+                          <label class="btnlbl" for="slide-dot-2">2</label>
+                          <label class="btnlbl" for="slide-dot-3">3</label>
+                        </div>
+                        
+                        <input class="slide-input" id="slide-dot-1" type="radio" name="slides" checked>
+                        <img class="slide-img" src="img/caroussel/1.png">
+                  
+                        <input class="slide-input" id="slide-dot-2" type="radio" name="slides">
+                        <img class="slide-img" src="img/caroussel/2.png">
+                        
+                        <input class="slide-input" id="slide-dot-3" type="radio" name="slides">
+                        <img class="slide-img" src="img/caroussel/3.png">
+                  
+                    </div> -->
+                    
+                    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js"></script>
+                    <canvas id="myChart" style="width:100%;max-width:600px"></canvas>
+
+                    <script>
+                    var xValues = ["Python", "C, C#, C++", "Java", "Web", "Conception projet"];
+                    var yValues = [90, 60, 70, 65, 70, 0, 100];
+                    var barColors = ["red", "green","blue","orange","brown"];
+
+                    new Chart("myChart", {
+                    type: "bar",
+                    data: {
+                        labels: xValues,
+                        datasets: [{
+                        backgroundColor: barColors,
+                        data: yValues
+                        }]
+                    },
+                    options: {
+                        legend: {display: false},
+                        title: {
+                        display: true,
+                        text: "Mes compétences (estimation en %)"
+                        }
+                    }
+                    });
+                    </script>
+
+                </div>
+            </div>
+        
+            <h4 class="stat-title">Mon cursus</h4>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="tl-icon">
+                        <i class="fa-solid fa-school"></i>
+                    </div>
+                    <p class="tl-duration">futur</p>
+                    <h5>licence en cybersecurite<span> - ?</span></h5>
+                    <p>
+                        BAC+3
+                    </p>
+                </div>
+                                     
+                <div class="timeline-item">
+                    <div class="tl-icon">
+                        <img src="img/logo/IMIE.png" style="border-radius: 100%;">
+                    </div>
+                    <p class="tl-duration">2023 - 2025</p>
+                    <h5>Lycee Valadon <span> - LIMOGES</span></h5>
+                    <p>
+                        BAC+2 - BTS SIO option SLAM.
+                    </p>
+                </div>
+                <div class="timeline-item">
+                    <div class="tl-icon">
+                        <img src="img/logo/CY.png" style="border-radius: 100%;">
+                    </div>
+                    <p class="tl-duration">2022-2023</p>
+                    <h5>BUT<span> - NANTES</span></h5>
+                    <p>
+                        BUT génie éléctrique et informatique.
+                    </p>
+                </div>
+                <div class="timeline-item">
+                    <div class="tl-icon">
+                        <i class="fa-solid fa-school"></i>
+                    </div>
+                    <p class="tl-duration">2022-2018</p>
+                    <h5>Lycée La Colinière<span> - NANTES</span></h5>
+                    <p>
+                        Baccalauréat technologique option STI2D
+                    </p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="tl-icon">
+                        <i class="fa-solid fa-school"></i>
+                    </div>
+                    <p class="tl-duration">2014 - 2018</p>
+                    <h5>Collège Les Sable d'or<span> - NANTES </span></h5>
+                    <p>
+                        
+                    </p>
+                </div>
+                
+            </div>
+
+            <h4 class="stat-title">Experiences professionnelles</h4>
+            
+            <div class="timeline">
+                <!-- 1 -->
+                <div class="timeline-item">
+                    <div class="tl-icon">
+                        <img src="img/logo/HANOVER.png" style="border-radius: 100%;">
+                    </div>
+                    <p class="tl-duration">2025 - (7 semaines)</p>
+                    <h5>developpeur<span> - Region Nouvelle Aquitaine</span></h5>
+                </div>
+                <!-- 2 -->
+                <div class="timeline-item">
+                    <div class="tl-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <p class="tl-duration">2024 (5 semaines)</p>
+                    <h5>developpeur<span> - Securinos</span></h5>
+                    <p>
+                        Gestion de données de l'entreprise et création de leur plateforme de vente en ligne.
+                    </p>
+                </div>
+                <!-- 3 -->
+                <div class="timeline-item">
+                    <div class="tl-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <p class="tl-duration">2018 (1 mois)</p>
+                    <h5>Stage de 3eme<span> - khune Nagel</span></h5>
+                    <p>
+                        Archivage et 
+                        traitement numérique de documents relatifs aux demandes, découverte des different services notamment 
+                        celui de l'infomatique de l'entreprise.
+                    </p>
+                </div>
+            
+
+            </div>
+        </section>
+        <section class="container" id="exp">
+            <div class="main-title">
+                <h2>Mes <span>Projets</span><span class="bg-text"></span></h2>
+            </div>
+            <p class="port-text">
+                Voici quelques-uns de mes projets de développement informatique.
+            </p>
+            <div class="portfolios">
+
+                <!-- Projet 1 -->
+                <div class="portfolio-item">
+                    <div class="image">
+                        <img src="img/JeuDeRole.png" alt="">
+                    </div>
+                    <div class="hover-items">
+                        <h3>Jeu de role</h3>
+                        <div class="icons">
+                            <a href="content\El_hamouli_Wassim_Créer un jeu de rôle.pdf2" class="main-btn" download="El_hamouli_Wassim_Créer un jeu de rôle.pdf2" target="_blank" class="icon">
+                                <i class="fa-sharp fa-solid fa-eye"></i>                                           
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 2 -->
+                <div class="portfolio-item">
+                    <div class="image">
+                        <img src="img/congressiste.jpg" alt="">
+                    </div>
+                    <div class="hover-items">
+                        <h3>    Projet seminaire</h3>
+                        <div class="icons">
+                            
+                            <a href="content\documentation_technique_seminaire.pdf" class="main-btn" download="documentation_technique_seminaire.pdf" target="_blank" class="icon">
+                                <i class="fa-sharp fa-solid fa-eye"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 2 -->
+                <div class="portfolio-item">
+                    <div class="image">
+                        <img src="img/congressistee.jpg" alt="">
+                    </div>
+                    <div class="hover-items">
+                        <h3>    Projet congressiste</h3>
+                        <div class="icons">
+                            
+                            <a href="content\congressiste.pdf.pdf" class="main-btn" download="congressiste.pdf.pdf" target="_blank" class="icon">
+                                <i class="fa-sharp fa-solid fa-eye"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>           
+                
+                <!-- Projet 3 -->
+                <div class="portfolio-item">
+                    <div class="image">
+                        <img src="img/flutter.jpg" alt="">
+                    </div>
+                    <div class="hover-items">
+                        <h3>Bibliotheque</h3>
+                        <div class="icons">
+                            <a href="content\documentation_technique_flutter.pdf" class="main-btn" download="documentation_technique_flutter.pdf" target="_blank" class="icon">
+                                <i class="fa-sharp fa-solid fa-eye"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Projet 4 -->
+                <div class="portfolio-item">
+                    <div class="image">
+                        <img src="img/jardinier.jpg" alt="">
+                    </div>
+                    <div class="hover-items">
+                        <h3>Jardninier (symfony)</h3>
+                        <div class="icons">
+                            <a href="content\jardinier.pdf.pdf" class="main-btn" download="jardinier.pdf.pdf" target="_blank" class="icon">
+                                <i class="fa-sharp fa-solid fa-eye"></i>                                           
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+
+
+
+        <section class="container" id="synthese">
+            <div class="main-title">
+                <h2>Tableau de <span>Synthèse</span><span class="bg-text"></span></h2>
+                <br>
+                <p>Voici mon tableau de synthèse, sur lequel figurent mes réalisations professionnelles
+                    ainsi que mes compétences <br>
+                    mises en œuvre au cours de mes 2 années d'études de BTS SIO SLAM.
+                </p>
+                <br>
+                <iframe src="content/Tableau_de_synthese_WE.pdf" width="90%" height="1200px"> </iframe>
+            </div>
+
+
+
+
+
+        </section>
+
+        
+
+        <section class="container" id="veilletechno">
+
+            <div class="main-title">
+                <h2>Veille <span>technologique</span><span class="bg-text"></span></h2>
+            </div>
+
+            <div class="port-text">
+                <h2><u>Qu’est-ce que la veille <span>technologique</span><span class="bg-text"></span> ?</u></h2>
+            </div>
+            <div class="port-text">
+                <p>La veille en général se définit comme l’ensemble des actions de recherche, de traitement et de diffusion de l’information utile sur un sujet donné, en vue de son exploitation. On distingue quatre types de veille, la veille commerciale, la veille concurrentielle, la veille environnementale et la veille technologique. La veille technologique (ou veille scientifique et technique) consiste à se tenir informé de façon coordonnée et dans le temps, sur les dernières innovations et technologies disponibles sur le marché et sur leur mise à disposition commerciale.
+    Les avantages d’effectuer une veille technologique sont variés, tant au niveau de l’entreprise qu’au niveau personnel :<br>
+        <br>
+        - Anticiper la menace et trouver des solutions en amont<br>
+        - Être à l’écoute de son marché en permanence<br>
+        - Adapter sa stratégie des concurrents et saisir des opportunités<br>
+        - Découvrir de nouvelles technologies et renforcer ses connaissances<br>
+        - Optimiser sa carrière <br>
+
+</p>
+            </div>
+
+            <div class="port-text">
+                <h2><u>Sujet de ma veille technologique</u></h2>
+            </div>
+            <div class="port-text">
+                <h2 class="titre_veille">Les outils de programmation de jeux vidéos</h2>
+            </div>
+
+            <div class="port-text">
+                <h2><u>Mes sources d'information</u></h2>
+            </div>
+
+            
+                <div class="blogs-content">
+
+                    <div class="blogs">
+                        <div class="blog">
+                            <img src="img/veilletechno/unity.png" >
+                            <div class="blog-text">
+                                <a href="https://blog.unity.com/fr/news" target="_blank">
+                                    <h4>
+                                        Unity Engine
+                                    </h4>
+                                </a>
+                                <p>
+                                    Un des plus répandus dans l'industrie du jeu vidéo du 
+                                    fait de sa rapidité aux prototypages et qu'il permet de sortir les jeux sur tous les supports.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="blog">
+                            <img src="img/veilletechno/unreal.png" alt="https://www.unrealengine.com/en-US/feed/blog">
+                            <div class="blog-text">
+                                <a href="https://www.unrealengine.com/en-US/feed" target="_blank">
+                                    <h4>
+                                        Unreal Engine
+                                    </h4>
+                                </a>
+                                <p>
+                                    Unreal Engine est un moteur de jeu vidéo propriétaire 
+                                    développé par Epic Games. 
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="blog">
+                            <img src="img/veilletechno/source.png" alt="">
+                            <div class="blog-text">
+                                <a href="https://en.wikipedia.org/wiki/Source_(game_engine)" target="_blank">
+                                    <h4>
+                                        Source Engine
+                                    </h4>
+                                </a>
+                                <p>
+                                    Source est un moteur de jeu 3D de la société Valve Software et utilisé depuis 2004.
+                                    C'est un moteur complet qui prend en charge graphisme, son, réseau et physiques.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="blog">
+                            <img src="img/veilletechno/5free.png" alt="">
+                            <div class="blog-text">
+                                <a href="https://www.kakuchopurei.com/2023/01/5-game-engines-next-indie-game-project/" target="_blank">
+                                    <h4>
+                                        5 Game Engines For Your Next Indie Game Project 
+                                    </h4>
+                                </a>
+                                <p>
+                                    5 Moteurs de jeu gratuits et simples d'utilisation, permettant de créer des jeux 
+                                    de grande qualité.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="blog">
+                            <img src="img/veilletechno/article2.png" alt="">
+                            <div class="blog-text">
+                                <a href="https://www.gamedeveloper.com/production/which-are-the-most-commonly-used-game-engines-" target="_blank">
+                                    <h4>
+                                        Which are the most commonly used Game Engines?
+                                    </h4>
+                                </a>
+                                <p>
+                                    Cet article présente une liste des moteurs de jeu les plus populaires.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="blog">
+                            <img src="img/veilletechno/article1.png" alt="">
+                            <div class="blog-text">
+                                <a href="https://webinarcare.com/best-game-engine-software/game-engine-statistics/" target="_blank">
+                                    <h4>
+                                        Game Engine Statistics 2023 
+                                    </h4>
+                                </a>
+                                <p>
+                                    Une liste de statistiques intéressantes concernant le marché des moteurs de jeu.
+                                </p>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+
+            <br>
+
+            <div class="port-text">
+                <h2><u>Qu'est-ce qu'un "moteur de jeu" ?</u></h2>
+            </div>
+            <div class="port-text">
+                <p>Un moteur de jeu est un ensemble de composants logiciels 
+                    qui effectuent des calculs de géométrie et de physique utilisés dans les jeux vidéo. 
+                    L'ensemble forme un simulateur en temps réel souple qui reproduit 
+                    les caractéristiques des mondes imaginaires dans lesquels se déroulent les jeux.
+                    Leur fonctionnement dépend généralement de langages de programmation tels que le C#, le C++ ou encore le Java.
+                </p>
+            </div>
+            
+            <div class="port-text">
+                <h2><u>Son évolution au fil des années</u></h2>
+            </div>
+            <div class="port-text">
+                <p> 
+                    Premièrement apparue dans les années 1990, la notion de "game engine" est apparue avec la sortie de Doom (1993).<br>
+                    En effet, Doom était une prouesse technologique de par sa structure faisant une séparation claire entre 
+                    Les composants moteur du jeu et les ressources numériques propres à Doom telles que les graphismes, 
+                    les sons, la musique ou les cinématiques.<br>
+                    Cette architecture a permis au code du jeu d'être réutilisé par d'autres développeurs, participant ainsi à 
+                    la croissance de l'industrie du jeu vidéo dans les années 90.<br>
+                    Ainsi, au fil des années et des modifications, une arborescence entière de moteurs de jeu verront le jour.
+                    Parmi les plus importants nous retrouvons <a class="titre_veille" href="https://upload.wikimedia.org/wikipedia/commons/6/63/Quake_-_family_tree.svg" target="_blank">Quake engine</a>, à partir duquel apparaitront Source Engine (Half-Life, Portal, Counter-Strike), 
+                    Unreal Engine (Sea of Thieves, Fortnite, Valorant), et bien d'autres...
+                </p>
+            </div>
+
+            <div class="port-text">
+                <h2><u>Les nouvelles technologies</u></h2>
+            </div>
+            <div class="port-text">
+                <p>
+                    Aujourd'hui, avec l'avènement de l'open-source, n'importe quel développeur peut s'équiper d'outils puissants tels que 
+                    Unity Engine ou Unreal Engine. Ces deux moteurs ont la particularité d'être axés sur la communauté, permettant donc 
+                    d'avoir accès à une large bibliothèque de modèles 3D, de bouts de code, d'animations, et plus...
+                    <br>
+                    Parmi les dernières prouesses technologies nous retrouvons l'arrivée du photoréalisme, de la réalité virtuelle ou encore le ray tracing.
+                    <br>
+                    Pour avoir un aperçu des avancées de photoréalisme dans les jeux vidéos, voici une vidéo de présentation du moteur d'Unreal Engine :
+                    <br>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/Wj48Yqnm0ZM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <br>
+                    La réalité virtuelle est pour beaucoup est vue comme une des plus grandes avancées dans le domaine du jeu vidéo. Il s'agit de plonger le joueur dans un monde en 3D
+                    grâce à un casque de réalité virtuelle, chaque oeil est face à un écran et des capteurs de mouvement permettent de détecter les changement de diréction du casque.
+                    Voici un exemple, il s'agit d'un extrait du jeu Half-Life Alyx, considéré comme étant le meilleur jeu VR existant : 
+                    <br>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/O2W0N3uKXmo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <br>
+                    Enfin, le ray tracing est une technologie complexe mais utile dans le jeu vidéo. Il s'agit de calculer en direct les reflets des matières présentes dans une scène.
+                    Des millions de "rayons" sont envoyés depuis la caméra du joueur et calculent chacun la couleur du pixel associé dépedant des reflexions du rayon.
+                    Voici une vidéo explicative du concept de ray tracing :
+                    <br>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/oCsgTrGLDiI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <br>
+                    Et enfin, voici une démonstration du ray tracing appliqué sur Portal, un jeu de 2007 :
+                    <br>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/YWze9NdO4YI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </p>
+            </div>
+
+        </section>
+
+        
+        <section class="container contact" id="contact">
+            <div class="contact-container">
+                <div class="main-title">
+                    <h2>Contact<span></span><span class="bg-text"></span></h2>
+                </div>
+                <div class="contact-content-con">
+                    <div class="left-contact">
+                        <h4>Page de contact</h4>
+                        <p>
+                            N'hésitez pas à me contacter si vous avez une question, une proposition
+                            ou si vous souhaitez prendre contact avec moi.
+                        </p>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <div class="icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Localisation :</span>
+                                </div>
+                                <p>
+                                    Nantes et Limoges
+                                </p>
+                            </div>
+                            <div class="contact-item">
+                                <div class="icon">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>Email :</span>
+                                </div>
+                                <p>
+                                    <span>wassim8744@gmail.com</span>
+                                </p>
+                            </div>
+                            <div class="contact-item">
+                                <div class="icon">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <span>Numéro de telephone :</span>
+                                </div>
+                                <p>
+                                    <span>0767066148</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="contact-icons">
+                            <div class="contact-icon">
+                                <a href="https://github.com/wassimelhamouli" target="_blank">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://www.linkedin.com/in/wassim-el-hamouli-9b7595257/" target="_blank">
+                                    <i class="fab fa-linkedin"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="right-contact">
+                        <form action="mailto:wassim8744@gmail.com" method="post" enctype="text/plain" class="contact-form">
+                            <div class="input-control i-c-2">
+                                <input type="text" required placeholder="Votre Nom" name="Nom">
+                                <input type="email" required placeholder="Votre adresse email" name="Adresse email">
+                            </div>
+                            <div class="input-control">
+                                <input type="text" required placeholder="Objet" name="Objet">
+                            </div>
+                            <div class="input-control">
+                                <textarea name="Massage" cols="15" rows="8" placeholder="Message..."></textarea>
+                            </div>
+                            <div class="submit-btn">
+                                <input type="submit" class="send-btn"></input>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="controls">
+        <div class="control active-btn" data-id="home" >
+            <i class="fas fa-home"></i>
+        </div>
+        <div class="control" data-id="infos">
+            <i class="fas fa-user"></i>
+        </div>
+        <div class="control" data-id="exp">
+            <i class="fas fa-briefcase"></i>
+        </div>
+        <div class="control" data-id="synthese">
+            <i class="far fa-newspaper"></i>
+        </div>
+        <div class="control" data-id="veilletechno">
+            <i class="fa-solid fa-microchip"></i>
+        </div>
+        <div class="control" data-id="contact">
+            <i class="fas fa-envelope"></i>
+        </div>
+    </div>
+    <div class="theme-btn">
+        <i class="fas fa-adjust"></i>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
